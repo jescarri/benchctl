@@ -12,6 +12,11 @@ VXI-11. A raw socket on TCP 5025 is a last resort, used only when you ask for it
 Output is JSON on stdout (`--human` gives tables) and diagnostics on stderr. Exit codes:
 `0` ok, `1` instrument/SCPI error, `2` usage, `3` unreachable, `4` verification failed.
 
+## Blog posts
+
+- [benchctl: controlling my electronics bench from a Go CLI](https://jesus.identitylabs.mx/blog/benchctl-bench-automation/): the architecture, wiring checks and test plans.
+- [A 1 ms glitch keyed my PTT circuit until I changed one part](https://jesus.identitylabs.mx/blog/ptt-circuit-validation/): a real circuit tested with benchctl.
+
 ## Install
 
 Prebuilt static binaries (linux/darwin × amd64/arm64) are on the
