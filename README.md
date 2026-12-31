@@ -14,8 +14,8 @@ Output is JSON on stdout (`--human` gives tables) and diagnostics on stderr. Exi
 
 ## Blog posts
 
-- [benchctl: controlling my electronics bench from a Go CLI](https://jesus.identitylabs.mx/blog/benchctl-bench-automation/): the architecture, wiring checks and test plans.
-- [A 1 ms glitch keyed my PTT circuit until I changed one part](https://jesus.identitylabs.mx/blog/ptt-circuit-validation/): a real circuit tested with benchctl.
+- [benchctl: a Go CLI for Siglent bench instruments](https://jesus.identitylabs.mx/blog/benchctl-bench-automation/): the architecture, wiring checks and test plans.
+- [Bench tests of the IC-910H PTT circuit](https://jesus.identitylabs.mx/blog/ptt-circuit-validation/): a real circuit tested with benchctl.
 
 ## Install
 
